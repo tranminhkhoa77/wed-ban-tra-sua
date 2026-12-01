@@ -1,0 +1,1052 @@
+[
+  {
+    "slug": "tra-sua-tran-chau-duong-den",
+    "name": "Trà sữa trân châu đường đen",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-tran-chau-duong-den-main.webp",
+        "fallback": "/images/products/tra-sua-tran-chau-duong-den-main.svg",
+        "prompt": "professional food photography of Trà sữa trân châu đường đen bubble tea in a clear plastic cup with trân châu đường đen, condensation droplets, soft studio lighting, shallow depth of field, warm caramel beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-tran-chau-duong-den-detail.webp",
+        "fallback": "/images/products/tra-sua-tran-chau-duong-den-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa trân châu đường đen, close-up of trân châu đường đen texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, warm caramel beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-tran-chau-duong-den-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-tran-chau-duong-den-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa trân châu đường đen bubble tea with trân châu đường đen at a welcoming modern cafe, soft studio lighting, shallow depth of field, warm caramel beige background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-thai-xanh",
+    "name": "Trà sữa Thái xanh",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-thai-xanh-main.webp",
+        "fallback": "/images/products/tra-sua-thai-xanh-main.svg",
+        "prompt": "professional food photography of Trà sữa Thái xanh bubble tea in a clear plastic cup with thạch sữa mềm, condensation droplets, soft studio lighting, shallow depth of field, soft mint green background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-thai-xanh-detail.webp",
+        "fallback": "/images/products/tra-sua-thai-xanh-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa Thái xanh, close-up of thạch sữa mềm texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, soft mint green background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-thai-xanh-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-thai-xanh-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa Thái xanh bubble tea with thạch sữa mềm at a welcoming modern cafe, soft studio lighting, shallow depth of field, soft mint green background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-thai-do",
+    "name": "Trà sữa Thái đỏ",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-thai-do-main.webp",
+        "fallback": "/images/products/tra-sua-thai-do-main.svg",
+        "prompt": "professional food photography of Trà sữa Thái đỏ bubble tea in a clear plastic cup with trân châu đen, condensation droplets, soft studio lighting, shallow depth of field, soft terracotta background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-thai-do-detail.webp",
+        "fallback": "/images/products/tra-sua-thai-do-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa Thái đỏ, close-up of trân châu đen texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, soft terracotta background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-thai-do-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-thai-do-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa Thái đỏ bubble tea with trân châu đen at a welcoming modern cafe, soft studio lighting, shallow depth of field, soft terracotta background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "hong-tra-sua",
+    "name": "Hồng trà sữa",
+    "images": {
+      "main": {
+        "webp": "/images/products/hong-tra-sua-main.webp",
+        "fallback": "/images/products/hong-tra-sua-main.svg",
+        "prompt": "professional food photography of Hồng trà sữa bubble tea in a clear plastic cup with trân châu trắng, condensation droplets, soft studio lighting, shallow depth of field, cream tea beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/hong-tra-sua-detail.webp",
+        "fallback": "/images/products/hong-tra-sua-detail.svg",
+        "prompt": "professional macro food photography of Hồng trà sữa, close-up of trân châu trắng texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, cream tea beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/hong-tra-sua-lifestyle.webp",
+        "fallback": "/images/products/hong-tra-sua-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Hồng trà sữa bubble tea with trân châu trắng at a welcoming modern cafe, soft studio lighting, shallow depth of field, cream tea beige background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-oolong",
+    "name": "Trà sữa Oolong",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-oolong-main.webp",
+        "fallback": "/images/products/tra-sua-oolong-main.svg",
+        "prompt": "professional food photography of Trà sữa Oolong bubble tea in a clear plastic cup with thạch dừa, condensation droplets, soft studio lighting, shallow depth of field, pale golden tea background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-oolong-detail.webp",
+        "fallback": "/images/products/tra-sua-oolong-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa Oolong, close-up of thạch dừa texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, pale golden tea background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-oolong-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-oolong-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa Oolong bubble tea with thạch dừa at a welcoming modern cafe, soft studio lighting, shallow depth of field, pale golden tea background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-earl-grey",
+    "name": "Trà sữa Earl Grey",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-earl-grey-main.webp",
+        "fallback": "/images/products/tra-sua-earl-grey-main.svg",
+        "prompt": "professional food photography of Trà sữa Earl Grey bubble tea in a clear plastic cup with pudding trứng, condensation droplets, soft studio lighting, shallow depth of field, royal lavender beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-earl-grey-detail.webp",
+        "fallback": "/images/products/tra-sua-earl-grey-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa Earl Grey, close-up of pudding trứng texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, royal lavender beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-earl-grey-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-earl-grey-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa Earl Grey bubble tea with pudding trứng at a welcoming modern cafe, soft studio lighting, shallow depth of field, royal lavender beige background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-khoai-mon",
+    "name": "Trà sữa khoai môn",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-khoai-mon-main.webp",
+        "fallback": "/images/products/tra-sua-khoai-mon-main.svg",
+        "prompt": "professional food photography of Trà sữa khoai môn bubble tea in a clear plastic cup with trân châu hoàng kim, condensation droplets, soft studio lighting, shallow depth of field, soft taro lilac background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-khoai-mon-detail.webp",
+        "fallback": "/images/products/tra-sua-khoai-mon-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa khoai môn, close-up of trân châu hoàng kim texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, soft taro lilac background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-khoai-mon-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-khoai-mon-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa khoai môn bubble tea with trân châu hoàng kim at a welcoming modern cafe, soft studio lighting, shallow depth of field, soft taro lilac background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-hokkaido",
+    "name": "Trà sữa Hokkaido",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-hokkaido-main.webp",
+        "fallback": "/images/products/tra-sua-hokkaido-main.svg",
+        "prompt": "professional food photography of Trà sữa Hokkaido bubble tea in a clear plastic cup with trân châu đen, condensation droplets, soft studio lighting, shallow depth of field, warm milk caramel background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-hokkaido-detail.webp",
+        "fallback": "/images/products/tra-sua-hokkaido-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa Hokkaido, close-up of trân châu đen texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, warm milk caramel background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-hokkaido-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-hokkaido-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa Hokkaido bubble tea with trân châu đen at a welcoming modern cafe, soft studio lighting, shallow depth of field, warm milk caramel background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-matcha",
+    "name": "Trà sữa Matcha",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-matcha-main.webp",
+        "fallback": "/images/products/tra-sua-matcha-main.svg",
+        "prompt": "professional food photography of Trà sữa Matcha bubble tea in a clear plastic cup with thạch dừa, condensation droplets, soft studio lighting, shallow depth of field, matcha green background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-matcha-detail.webp",
+        "fallback": "/images/products/tra-sua-matcha-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa Matcha, close-up of thạch dừa texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, matcha green background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-matcha-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-matcha-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa Matcha bubble tea with thạch dừa at a welcoming modern cafe, soft studio lighting, shallow depth of field, matcha green background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-hojicha",
+    "name": "Trà sữa Hojicha",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-hojicha-main.webp",
+        "fallback": "/images/products/tra-sua-hojicha-main.svg",
+        "prompt": "professional food photography of Trà sữa Hojicha bubble tea in a clear plastic cup with pudding trứng, condensation droplets, soft studio lighting, shallow depth of field, roasted tea tan background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-hojicha-detail.webp",
+        "fallback": "/images/products/tra-sua-hojicha-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa Hojicha, close-up of pudding trứng texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, roasted tea tan background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-hojicha-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-hojicha-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa Hojicha bubble tea with pudding trứng at a welcoming modern cafe, soft studio lighting, shallow depth of field, roasted tea tan background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "sua-tuoi-tran-chau-duong-den",
+    "name": "Sữa tươi trân châu đường đen",
+    "images": {
+      "main": {
+        "webp": "/images/products/sua-tuoi-tran-chau-duong-den-main.webp",
+        "fallback": "/images/products/sua-tuoi-tran-chau-duong-den-main.svg",
+        "prompt": "professional food photography of Sữa tươi trân châu đường đen bubble tea in a clear plastic cup with trân châu đường đen, condensation droplets, soft studio lighting, shallow depth of field, dark caramel cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/sua-tuoi-tran-chau-duong-den-detail.webp",
+        "fallback": "/images/products/sua-tuoi-tran-chau-duong-den-detail.svg",
+        "prompt": "professional macro food photography of Sữa tươi trân châu đường đen, close-up of trân châu đường đen texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, dark caramel cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/sua-tuoi-tran-chau-duong-den-lifestyle.webp",
+        "fallback": "/images/products/sua-tuoi-tran-chau-duong-den-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Sữa tươi trân châu đường đen bubble tea with trân châu đường đen at a welcoming modern cafe, soft studio lighting, shallow depth of field, dark caramel cream background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-nuong",
+    "name": "Trà sữa nướng",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-nuong-main.webp",
+        "fallback": "/images/products/tra-sua-nuong-main.svg",
+        "prompt": "professional food photography of Trà sữa nướng bubble tea in a clear plastic cup with trân châu đen, condensation droplets, soft studio lighting, shallow depth of field, toasted amber background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-nuong-detail.webp",
+        "fallback": "/images/products/tra-sua-nuong-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa nướng, close-up of trân châu đen texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, toasted amber background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-nuong-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-nuong-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa nướng bubble tea with trân châu đen at a welcoming modern cafe, soft studio lighting, shallow depth of field, toasted amber background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-kem-muoi",
+    "name": "Trà sữa kem muối",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-kem-muoi-main.webp",
+        "fallback": "/images/products/tra-sua-kem-muoi-main.svg",
+        "prompt": "professional food photography of Trà sữa kem muối bubble tea in a clear plastic cup with kem muối, condensation droplets, soft studio lighting, shallow depth of field, salty cream beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-kem-muoi-detail.webp",
+        "fallback": "/images/products/tra-sua-kem-muoi-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa kem muối, close-up of kem muối texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, salty cream beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-kem-muoi-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-kem-muoi-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa kem muối bubble tea with kem muối at a welcoming modern cafe, soft studio lighting, shallow depth of field, salty cream beige background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-pudding-trung",
+    "name": "Trà sữa pudding trứng",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-pudding-trung-main.webp",
+        "fallback": "/images/products/tra-sua-pudding-trung-main.svg",
+        "prompt": "professional food photography of Trà sữa pudding trứng bubble tea in a clear plastic cup with pudding trứng, condensation droplets, soft studio lighting, shallow depth of field, custard yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-pudding-trung-detail.webp",
+        "fallback": "/images/products/tra-sua-pudding-trung-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa pudding trứng, close-up of pudding trứng texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, custard yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-pudding-trung-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-pudding-trung-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa pudding trứng bubble tea with pudding trứng at a welcoming modern cafe, soft studio lighting, shallow depth of field, custard yellow background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-socola-bi",
+    "name": "Trà sữa socola Bỉ",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-socola-bi-main.webp",
+        "fallback": "/images/products/tra-sua-socola-bi-main.svg",
+        "prompt": "professional food photography of Trà sữa socola Bỉ bubble tea in a clear plastic cup with thạch cà phê, condensation droplets, soft studio lighting, shallow depth of field, cocoa brown background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-socola-bi-detail.webp",
+        "fallback": "/images/products/tra-sua-socola-bi-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa socola Bỉ, close-up of thạch cà phê texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, cocoa brown background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-socola-bi-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-socola-bi-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa socola Bỉ bubble tea with thạch cà phê at a welcoming modern cafe, soft studio lighting, shallow depth of field, cocoa brown background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-bac-ha",
+    "name": "Trà sữa bạc hà",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-bac-ha-main.webp",
+        "fallback": "/images/products/tra-sua-bac-ha-main.svg",
+        "prompt": "professional food photography of Trà sữa bạc hà bubble tea in a clear plastic cup with trân châu trắng, condensation droplets, soft studio lighting, shallow depth of field, mint cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-bac-ha-detail.webp",
+        "fallback": "/images/products/tra-sua-bac-ha-detail.svg",
+        "prompt": "professional macro food photography of Trà sữa bạc hà, close-up of trân châu trắng texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, mint cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-bac-ha-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-bac-ha-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà sữa bạc hà bubble tea with trân châu trắng at a welcoming modern cafe, soft studio lighting, shallow depth of field, mint cream background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-vua-hoang-kim",
+    "name": "Trà Sữa Vua Hoàng Kim",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-vua-hoang-kim-main.webp",
+        "fallback": "/images/products/tra-sua-vua-hoang-kim-main.svg",
+        "prompt": "professional food photography of Trà Sữa Vua Hoàng Kim bubble tea in a clear plastic cup with trân châu hoàng kim và kem cheese, condensation droplets, soft studio lighting, shallow depth of field, royal golden yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-vua-hoang-kim-detail.webp",
+        "fallback": "/images/products/tra-sua-vua-hoang-kim-detail.svg",
+        "prompt": "professional macro food photography of Trà Sữa Vua Hoàng Kim, close-up of trân châu hoàng kim và kem cheese texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, royal golden yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-vua-hoang-kim-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-vua-hoang-kim-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà Sữa Vua Hoàng Kim bubble tea with trân châu hoàng kim và kem cheese at a welcoming modern cafe, soft studio lighting, shallow depth of field, royal golden yellow background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-ngai-vang",
+    "name": "Trà Sữa Ngai Vàng",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-ngai-vang-main.webp",
+        "fallback": "/images/products/tra-sua-ngai-vang-main.svg",
+        "prompt": "professional food photography of Trà Sữa Ngai Vàng bubble tea in a clear plastic cup with kem cheese và thạch cà phê, condensation droplets, soft studio lighting, shallow depth of field, royal cream gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-ngai-vang-detail.webp",
+        "fallback": "/images/products/tra-sua-ngai-vang-detail.svg",
+        "prompt": "professional macro food photography of Trà Sữa Ngai Vàng, close-up of kem cheese và thạch cà phê texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, royal cream gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-ngai-vang-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-ngai-vang-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà Sữa Ngai Vàng bubble tea with kem cheese và thạch cà phê at a welcoming modern cafe, soft studio lighting, shallow depth of field, royal cream gold background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-hoang-gia",
+    "name": "Trà Sữa Hoàng Gia",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-hoang-gia-main.webp",
+        "fallback": "/images/products/tra-sua-hoang-gia-main.svg",
+        "prompt": "professional food photography of Trà Sữa Hoàng Gia bubble tea in a clear plastic cup with trân châu trắng và pudding trứng, condensation droplets, soft studio lighting, shallow depth of field, royal burgundy gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-hoang-gia-detail.webp",
+        "fallback": "/images/products/tra-sua-hoang-gia-detail.svg",
+        "prompt": "professional macro food photography of Trà Sữa Hoàng Gia, close-up of trân châu trắng và pudding trứng texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, royal burgundy gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-hoang-gia-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-hoang-gia-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà Sữa Hoàng Gia bubble tea with trân châu trắng và pudding trứng at a welcoming modern cafe, soft studio lighting, shallow depth of field, royal burgundy gold background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-vua-khoai-mon",
+    "name": "Trà Sữa Vua Khoai Môn",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-vua-khoai-mon-main.webp",
+        "fallback": "/images/products/tra-sua-vua-khoai-mon-main.svg",
+        "prompt": "professional food photography of Trà Sữa Vua Khoai Môn bubble tea in a clear plastic cup with trân châu hoàng kim, condensation droplets, soft studio lighting, shallow depth of field, royal taro lilac background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-vua-khoai-mon-detail.webp",
+        "fallback": "/images/products/tra-sua-vua-khoai-mon-detail.svg",
+        "prompt": "professional macro food photography of Trà Sữa Vua Khoai Môn, close-up of trân châu hoàng kim texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, royal taro lilac background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-vua-khoai-mon-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-vua-khoai-mon-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà Sữa Vua Khoai Môn bubble tea with trân châu hoàng kim at a welcoming modern cafe, soft studio lighting, shallow depth of field, royal taro lilac background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-dao-cam-sa",
+    "name": "Trà đào cam sả",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-dao-cam-sa-main.webp",
+        "fallback": "/images/products/tra-dao-cam-sa-main.svg",
+        "prompt": "professional food photography of Trà đào cam sả bubble tea in a clear plastic cup with đào miếng và thạch trái cây, condensation droplets, soft studio lighting, shallow depth of field, peach orange background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-dao-cam-sa-detail.webp",
+        "fallback": "/images/products/tra-dao-cam-sa-detail.svg",
+        "prompt": "professional macro food photography of Trà đào cam sả, close-up of đào miếng và thạch trái cây texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, peach orange background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-dao-cam-sa-lifestyle.webp",
+        "fallback": "/images/products/tra-dao-cam-sa-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà đào cam sả bubble tea with đào miếng và thạch trái cây at a welcoming modern cafe, soft studio lighting, shallow depth of field, peach orange background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-vai",
+    "name": "Trà vải",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-vai-main.webp",
+        "fallback": "/images/products/tra-vai-main.svg",
+        "prompt": "professional food photography of Trà vải bubble tea in a clear plastic cup with vải miếng và thạch dừa, condensation droplets, soft studio lighting, shallow depth of field, soft lychee pink background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-vai-detail.webp",
+        "fallback": "/images/products/tra-vai-detail.svg",
+        "prompt": "professional macro food photography of Trà vải, close-up of vải miếng và thạch dừa texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, soft lychee pink background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-vai-lifestyle.webp",
+        "fallback": "/images/products/tra-vai-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà vải bubble tea with vải miếng và thạch dừa at a welcoming modern cafe, soft studio lighting, shallow depth of field, soft lychee pink background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-dau-tam",
+    "name": "Trà dâu tằm",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-dau-tam-main.webp",
+        "fallback": "/images/products/tra-dau-tam-main.svg",
+        "prompt": "professional food photography of Trà dâu tằm bubble tea in a clear plastic cup with thạch trái cây, condensation droplets, soft studio lighting, shallow depth of field, mulberry berry red background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-dau-tam-detail.webp",
+        "fallback": "/images/products/tra-dau-tam-detail.svg",
+        "prompt": "professional macro food photography of Trà dâu tằm, close-up of thạch trái cây texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, mulberry berry red background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-dau-tam-lifestyle.webp",
+        "fallback": "/images/products/tra-dau-tam-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà dâu tằm bubble tea with thạch trái cây at a welcoming modern cafe, soft studio lighting, shallow depth of field, mulberry berry red background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-xoai",
+    "name": "Trà xoài",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-xoai-main.webp",
+        "fallback": "/images/products/tra-xoai-main.svg",
+        "prompt": "professional food photography of Trà xoài bubble tea in a clear plastic cup with thạch dừa, condensation droplets, soft studio lighting, shallow depth of field, mango yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-xoai-detail.webp",
+        "fallback": "/images/products/tra-xoai-detail.svg",
+        "prompt": "professional macro food photography of Trà xoài, close-up of thạch dừa texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, mango yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-xoai-lifestyle.webp",
+        "fallback": "/images/products/tra-xoai-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà xoài bubble tea with thạch dừa at a welcoming modern cafe, soft studio lighting, shallow depth of field, mango yellow background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-chanh-day",
+    "name": "Trà chanh dây",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-chanh-day-main.webp",
+        "fallback": "/images/products/tra-chanh-day-main.svg",
+        "prompt": "professional food photography of Trà chanh dây bubble tea in a clear plastic cup with hạt é, condensation droplets, soft studio lighting, shallow depth of field, passion fruit yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-chanh-day-detail.webp",
+        "fallback": "/images/products/tra-chanh-day-detail.svg",
+        "prompt": "professional macro food photography of Trà chanh dây, close-up of hạt é texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, passion fruit yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-chanh-day-lifestyle.webp",
+        "fallback": "/images/products/tra-chanh-day-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà chanh dây bubble tea with hạt é at a welcoming modern cafe, soft studio lighting, shallow depth of field, passion fruit yellow background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-oi-hong",
+    "name": "Trà ổi hồng",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-oi-hong-main.webp",
+        "fallback": "/images/products/tra-oi-hong-main.svg",
+        "prompt": "professional food photography of Trà ổi hồng bubble tea in a clear plastic cup with thạch trái cây, condensation droplets, soft studio lighting, shallow depth of field, guava pink background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-oi-hong-detail.webp",
+        "fallback": "/images/products/tra-oi-hong-detail.svg",
+        "prompt": "professional macro food photography of Trà ổi hồng, close-up of thạch trái cây texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, guava pink background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-oi-hong-lifestyle.webp",
+        "fallback": "/images/products/tra-oi-hong-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà ổi hồng bubble tea with thạch trái cây at a welcoming modern cafe, soft studio lighting, shallow depth of field, guava pink background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-dua-luoi",
+    "name": "Trà dưa lưới",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-dua-luoi-main.webp",
+        "fallback": "/images/products/tra-dua-luoi-main.svg",
+        "prompt": "professional food photography of Trà dưa lưới bubble tea in a clear plastic cup with thạch dừa, condensation droplets, soft studio lighting, shallow depth of field, melon green background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-dua-luoi-detail.webp",
+        "fallback": "/images/products/tra-dua-luoi-detail.svg",
+        "prompt": "professional macro food photography of Trà dưa lưới, close-up of thạch dừa texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, melon green background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-dua-luoi-lifestyle.webp",
+        "fallback": "/images/products/tra-dua-luoi-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà dưa lưới bubble tea with thạch dừa at a welcoming modern cafe, soft studio lighting, shallow depth of field, melon green background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-nho",
+    "name": "Trà nho",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-nho-main.webp",
+        "fallback": "/images/products/tra-nho-main.svg",
+        "prompt": "professional food photography of Trà nho bubble tea in a clear plastic cup with thạch trái cây, condensation droplets, soft studio lighting, shallow depth of field, grape purple background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-nho-detail.webp",
+        "fallback": "/images/products/tra-nho-detail.svg",
+        "prompt": "professional macro food photography of Trà nho, close-up of thạch trái cây texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, grape purple background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-nho-lifestyle.webp",
+        "fallback": "/images/products/tra-nho-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà nho bubble tea with thạch trái cây at a welcoming modern cafe, soft studio lighting, shallow depth of field, grape purple background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-oolong-kem-cheese",
+    "name": "Trà Oolong kem cheese",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-oolong-kem-cheese-main.webp",
+        "fallback": "/images/products/tra-oolong-kem-cheese-main.svg",
+        "prompt": "professional food photography of Trà Oolong kem cheese bubble tea in a clear plastic cup with kem cheese, condensation droplets, soft studio lighting, shallow depth of field, oolong cream gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-oolong-kem-cheese-detail.webp",
+        "fallback": "/images/products/tra-oolong-kem-cheese-detail.svg",
+        "prompt": "professional macro food photography of Trà Oolong kem cheese, close-up of kem cheese texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, oolong cream gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-oolong-kem-cheese-lifestyle.webp",
+        "fallback": "/images/products/tra-oolong-kem-cheese-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà Oolong kem cheese bubble tea with kem cheese at a welcoming modern cafe, soft studio lighting, shallow depth of field, oolong cream gold background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "hong-tra-macchiato",
+    "name": "Hồng trà Macchiato",
+    "images": {
+      "main": {
+        "webp": "/images/products/hong-tra-macchiato-main.webp",
+        "fallback": "/images/products/hong-tra-macchiato-main.svg",
+        "prompt": "professional food photography of Hồng trà Macchiato bubble tea in a clear plastic cup with kem cheese, condensation droplets, soft studio lighting, shallow depth of field, tea cream beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/hong-tra-macchiato-detail.webp",
+        "fallback": "/images/products/hong-tra-macchiato-detail.svg",
+        "prompt": "professional macro food photography of Hồng trà Macchiato, close-up of kem cheese texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, tea cream beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/hong-tra-macchiato-lifestyle.webp",
+        "fallback": "/images/products/hong-tra-macchiato-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Hồng trà Macchiato bubble tea with kem cheese at a welcoming modern cafe, soft studio lighting, shallow depth of field, tea cream beige background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "matcha-kem-cheese",
+    "name": "Matcha kem cheese",
+    "images": {
+      "main": {
+        "webp": "/images/products/matcha-kem-cheese-main.webp",
+        "fallback": "/images/products/matcha-kem-cheese-main.svg",
+        "prompt": "professional food photography of Matcha kem cheese bubble tea in a clear plastic cup with kem cheese, condensation droplets, soft studio lighting, shallow depth of field, matcha green cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/matcha-kem-cheese-detail.webp",
+        "fallback": "/images/products/matcha-kem-cheese-detail.svg",
+        "prompt": "professional macro food photography of Matcha kem cheese, close-up of kem cheese texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, matcha green cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/matcha-kem-cheese-lifestyle.webp",
+        "fallback": "/images/products/matcha-kem-cheese-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Matcha kem cheese bubble tea with kem cheese at a welcoming modern cafe, soft studio lighting, shallow depth of field, matcha green cream background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-dao-macchiato",
+    "name": "Trà đào Macchiato",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-dao-macchiato-main.webp",
+        "fallback": "/images/products/tra-dao-macchiato-main.svg",
+        "prompt": "professional food photography of Trà đào Macchiato bubble tea in a clear plastic cup with kem cheese, condensation droplets, soft studio lighting, shallow depth of field, peach cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-dao-macchiato-detail.webp",
+        "fallback": "/images/products/tra-dao-macchiato-detail.svg",
+        "prompt": "professional macro food photography of Trà đào Macchiato, close-up of kem cheese texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, peach cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-dao-macchiato-lifestyle.webp",
+        "fallback": "/images/products/tra-dao-macchiato-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Trà đào Macchiato bubble tea with kem cheese at a welcoming modern cafe, soft studio lighting, shallow depth of field, peach cream background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-oolong-kem-muoi",
+    "name": "Oolong kem muối",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-oolong-kem-muoi-main.webp",
+        "fallback": "/images/products/tra-sua-oolong-kem-muoi-main.svg",
+        "prompt": "professional food photography of Oolong kem muối bubble tea in a clear plastic cup with kem muối, condensation droplets, soft studio lighting, shallow depth of field, salted cream tan background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-oolong-kem-muoi-detail.webp",
+        "fallback": "/images/products/tra-sua-oolong-kem-muoi-detail.svg",
+        "prompt": "professional macro food photography of Oolong kem muối, close-up of kem muối texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, salted cream tan background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-oolong-kem-muoi-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-oolong-kem-muoi-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Oolong kem muối bubble tea with kem muối at a welcoming modern cafe, soft studio lighting, shallow depth of field, salted cream tan background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "da-xay-matcha",
+    "name": "Matcha đá xay",
+    "images": {
+      "main": {
+        "webp": "/images/products/da-xay-matcha-main.webp",
+        "fallback": "/images/products/da-xay-matcha-main.svg",
+        "prompt": "professional food photography of Matcha đá xay bubble tea in a clear plastic cup with kem cheese, condensation droplets, soft studio lighting, shallow depth of field, matcha green background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/da-xay-matcha-detail.webp",
+        "fallback": "/images/products/da-xay-matcha-detail.svg",
+        "prompt": "professional macro food photography of Matcha đá xay, close-up of kem cheese texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, matcha green background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/da-xay-matcha-lifestyle.webp",
+        "fallback": "/images/products/da-xay-matcha-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Matcha đá xay bubble tea with kem cheese at a welcoming modern cafe, soft studio lighting, shallow depth of field, matcha green background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "da-xay-socola",
+    "name": "Socola đá xay",
+    "images": {
+      "main": {
+        "webp": "/images/products/da-xay-socola-main.webp",
+        "fallback": "/images/products/da-xay-socola-main.svg",
+        "prompt": "professional food photography of Socola đá xay bubble tea in a clear plastic cup with kem cheese, condensation droplets, soft studio lighting, shallow depth of field, chocolate brown background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/da-xay-socola-detail.webp",
+        "fallback": "/images/products/da-xay-socola-detail.svg",
+        "prompt": "professional macro food photography of Socola đá xay, close-up of kem cheese texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, chocolate brown background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/da-xay-socola-lifestyle.webp",
+        "fallback": "/images/products/da-xay-socola-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Socola đá xay bubble tea with kem cheese at a welcoming modern cafe, soft studio lighting, shallow depth of field, chocolate brown background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "da-xay-khoai-mon",
+    "name": "Khoai môn đá xay",
+    "images": {
+      "main": {
+        "webp": "/images/products/da-xay-khoai-mon-main.webp",
+        "fallback": "/images/products/da-xay-khoai-mon-main.svg",
+        "prompt": "professional food photography of Khoai môn đá xay bubble tea in a clear plastic cup with trân châu hoàng kim, condensation droplets, soft studio lighting, shallow depth of field, taro lilac background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/da-xay-khoai-mon-detail.webp",
+        "fallback": "/images/products/da-xay-khoai-mon-detail.svg",
+        "prompt": "professional macro food photography of Khoai môn đá xay, close-up of trân châu hoàng kim texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, taro lilac background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/da-xay-khoai-mon-lifestyle.webp",
+        "fallback": "/images/products/da-xay-khoai-mon-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Khoai môn đá xay bubble tea with trân châu hoàng kim at a welcoming modern cafe, soft studio lighting, shallow depth of field, taro lilac background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "smoothie-xoai",
+    "name": "Smoothie xoài",
+    "images": {
+      "main": {
+        "webp": "/images/products/smoothie-xoai-main.webp",
+        "fallback": "/images/products/smoothie-xoai-main.svg",
+        "prompt": "professional food photography of Smoothie xoài bubble tea in a clear plastic cup with thạch dừa, condensation droplets, soft studio lighting, shallow depth of field, mango yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/smoothie-xoai-detail.webp",
+        "fallback": "/images/products/smoothie-xoai-detail.svg",
+        "prompt": "professional macro food photography of Smoothie xoài, close-up of thạch dừa texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, mango yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/smoothie-xoai-lifestyle.webp",
+        "fallback": "/images/products/smoothie-xoai-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Smoothie xoài bubble tea with thạch dừa at a welcoming modern cafe, soft studio lighting, shallow depth of field, mango yellow background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "smoothie-dau",
+    "name": "Smoothie dâu",
+    "images": {
+      "main": {
+        "webp": "/images/products/smoothie-dau-main.webp",
+        "fallback": "/images/products/smoothie-dau-main.svg",
+        "prompt": "professional food photography of Smoothie dâu bubble tea in a clear plastic cup with thạch trái cây, condensation droplets, soft studio lighting, shallow depth of field, strawberry pink background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/smoothie-dau-detail.webp",
+        "fallback": "/images/products/smoothie-dau-detail.svg",
+        "prompt": "professional macro food photography of Smoothie dâu, close-up of thạch trái cây texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, strawberry pink background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/smoothie-dau-lifestyle.webp",
+        "fallback": "/images/products/smoothie-dau-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Smoothie dâu bubble tea with thạch trái cây at a welcoming modern cafe, soft studio lighting, shallow depth of field, strawberry pink background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "smoothie-viet-quat",
+    "name": "Smoothie việt quất",
+    "images": {
+      "main": {
+        "webp": "/images/products/smoothie-viet-quat-main.webp",
+        "fallback": "/images/products/smoothie-viet-quat-main.svg",
+        "prompt": "professional food photography of Smoothie việt quất bubble tea in a clear plastic cup with thạch dừa, condensation droplets, soft studio lighting, shallow depth of field, blueberry purple background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/smoothie-viet-quat-detail.webp",
+        "fallback": "/images/products/smoothie-viet-quat-detail.svg",
+        "prompt": "professional macro food photography of Smoothie việt quất, close-up of thạch dừa texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, blueberry purple background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/smoothie-viet-quat-lifestyle.webp",
+        "fallback": "/images/products/smoothie-viet-quat-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Smoothie việt quất bubble tea with thạch dừa at a welcoming modern cafe, soft studio lighting, shallow depth of field, blueberry purple background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "ca-phe-sua",
+    "name": "Cà phê sữa",
+    "images": {
+      "main": {
+        "webp": "/images/products/ca-phe-sua-main.webp",
+        "fallback": "/images/products/ca-phe-sua-main.svg",
+        "prompt": "professional food photography of Cà phê sữa bubble tea in a clear plastic cup with thạch cà phê, condensation droplets, soft studio lighting, shallow depth of field, coffee brown background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/ca-phe-sua-detail.webp",
+        "fallback": "/images/products/ca-phe-sua-detail.svg",
+        "prompt": "professional macro food photography of Cà phê sữa, close-up of thạch cà phê texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, coffee brown background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/ca-phe-sua-lifestyle.webp",
+        "fallback": "/images/products/ca-phe-sua-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Cà phê sữa bubble tea with thạch cà phê at a welcoming modern cafe, soft studio lighting, shallow depth of field, coffee brown background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "bac-xiu",
+    "name": "Bạc xỉu",
+    "images": {
+      "main": {
+        "webp": "/images/products/bac-xiu-main.webp",
+        "fallback": "/images/products/bac-xiu-main.svg",
+        "prompt": "professional food photography of Bạc xỉu bubble tea in a clear plastic cup with thạch cà phê, condensation droplets, soft studio lighting, shallow depth of field, milk coffee cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/bac-xiu-detail.webp",
+        "fallback": "/images/products/bac-xiu-detail.svg",
+        "prompt": "professional macro food photography of Bạc xỉu, close-up of thạch cà phê texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, milk coffee cream background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/bac-xiu-lifestyle.webp",
+        "fallback": "/images/products/bac-xiu-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Bạc xỉu bubble tea with thạch cà phê at a welcoming modern cafe, soft studio lighting, shallow depth of field, milk coffee cream background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "ca-phe-muoi",
+    "name": "Cà phê muối",
+    "images": {
+      "main": {
+        "webp": "/images/products/ca-phe-muoi-main.webp",
+        "fallback": "/images/products/ca-phe-muoi-main.svg",
+        "prompt": "professional food photography of Cà phê muối bubble tea in a clear plastic cup with kem muối, condensation droplets, soft studio lighting, shallow depth of field, coffee cream tan background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/ca-phe-muoi-detail.webp",
+        "fallback": "/images/products/ca-phe-muoi-detail.svg",
+        "prompt": "professional macro food photography of Cà phê muối, close-up of kem muối texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, coffee cream tan background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/ca-phe-muoi-lifestyle.webp",
+        "fallback": "/images/products/ca-phe-muoi-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Cà phê muối bubble tea with kem muối at a welcoming modern cafe, soft studio lighting, shallow depth of field, coffee cream tan background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "ca-phe-dua",
+    "name": "Cà phê dừa",
+    "images": {
+      "main": {
+        "webp": "/images/products/ca-phe-dua-main.webp",
+        "fallback": "/images/products/ca-phe-dua-main.svg",
+        "prompt": "professional food photography of Cà phê dừa bubble tea in a clear plastic cup with thạch dừa, condensation droplets, soft studio lighting, shallow depth of field, coconut coffee beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/ca-phe-dua-detail.webp",
+        "fallback": "/images/products/ca-phe-dua-detail.svg",
+        "prompt": "professional macro food photography of Cà phê dừa, close-up of thạch dừa texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, coconut coffee beige background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/ca-phe-dua-lifestyle.webp",
+        "fallback": "/images/products/ca-phe-dua-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Cà phê dừa bubble tea with thạch dừa at a welcoming modern cafe, soft studio lighting, shallow depth of field, coconut coffee beige background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "cold-brew-cam",
+    "name": "Cold brew cam",
+    "images": {
+      "main": {
+        "webp": "/images/products/cold-brew-cam-main.webp",
+        "fallback": "/images/products/cold-brew-cam-main.svg",
+        "prompt": "professional food photography of Cold brew cam bubble tea in a clear plastic cup with cam lát, condensation droplets, soft studio lighting, shallow depth of field, orange coffee background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/cold-brew-cam-detail.webp",
+        "fallback": "/images/products/cold-brew-cam-detail.svg",
+        "prompt": "professional macro food photography of Cold brew cam, close-up of cam lát texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, orange coffee background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/cold-brew-cam-lifestyle.webp",
+        "fallback": "/images/products/cold-brew-cam-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Cold brew cam bubble tea with cam lát at a welcoming modern cafe, soft studio lighting, shallow depth of field, orange coffee background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "yogurt-dau",
+    "name": "Yogurt dâu",
+    "images": {
+      "main": {
+        "webp": "/images/products/yogurt-dau-main.webp",
+        "fallback": "/images/products/yogurt-dau-main.svg",
+        "prompt": "professional food photography of Yogurt dâu bubble tea in a clear plastic cup with thạch trái cây, condensation droplets, soft studio lighting, shallow depth of field, strawberry pink background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/yogurt-dau-detail.webp",
+        "fallback": "/images/products/yogurt-dau-detail.svg",
+        "prompt": "professional macro food photography of Yogurt dâu, close-up of thạch trái cây texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, strawberry pink background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/yogurt-dau-lifestyle.webp",
+        "fallback": "/images/products/yogurt-dau-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Yogurt dâu bubble tea with thạch trái cây at a welcoming modern cafe, soft studio lighting, shallow depth of field, strawberry pink background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "yogurt-xoai",
+    "name": "Yogurt xoài",
+    "images": {
+      "main": {
+        "webp": "/images/products/yogurt-xoai-main.webp",
+        "fallback": "/images/products/yogurt-xoai-main.svg",
+        "prompt": "professional food photography of Yogurt xoài bubble tea in a clear plastic cup with thạch dừa, condensation droplets, soft studio lighting, shallow depth of field, mango yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/yogurt-xoai-detail.webp",
+        "fallback": "/images/products/yogurt-xoai-detail.svg",
+        "prompt": "professional macro food photography of Yogurt xoài, close-up of thạch dừa texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, mango yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/yogurt-xoai-lifestyle.webp",
+        "fallback": "/images/products/yogurt-xoai-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Yogurt xoài bubble tea with thạch dừa at a welcoming modern cafe, soft studio lighting, shallow depth of field, mango yellow background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "sua-chua-viet-quat",
+    "name": "Sữa chua việt quất",
+    "images": {
+      "main": {
+        "webp": "/images/products/sua-chua-viet-quat-main.webp",
+        "fallback": "/images/products/sua-chua-viet-quat-main.svg",
+        "prompt": "professional food photography of Sữa chua việt quất bubble tea in a clear plastic cup with thạch trái cây, condensation droplets, soft studio lighting, shallow depth of field, blueberry purple background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/sua-chua-viet-quat-detail.webp",
+        "fallback": "/images/products/sua-chua-viet-quat-detail.svg",
+        "prompt": "professional macro food photography of Sữa chua việt quất, close-up of thạch trái cây texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, blueberry purple background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/sua-chua-viet-quat-lifestyle.webp",
+        "fallback": "/images/products/sua-chua-viet-quat-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Sữa chua việt quất bubble tea with thạch trái cây at a welcoming modern cafe, soft studio lighting, shallow depth of field, blueberry purple background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "combo-2-ly",
+    "name": "Combo 2 ly thân tình",
+    "images": {
+      "main": {
+        "webp": "/images/products/combo-2-ly-main.webp",
+        "fallback": "/images/products/combo-2-ly-main.svg",
+        "prompt": "professional food photography of Combo 2 ly thân tình bubble tea in a clear plastic cup with tùy chọn topping, condensation droplets, soft studio lighting, shallow depth of field, royal cream gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/combo-2-ly-detail.webp",
+        "fallback": "/images/products/combo-2-ly-detail.svg",
+        "prompt": "professional macro food photography of Combo 2 ly thân tình, close-up of tùy chọn topping texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, royal cream gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/combo-2-ly-lifestyle.webp",
+        "fallback": "/images/products/combo-2-ly-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Combo 2 ly thân tình bubble tea with tùy chọn topping at a welcoming modern cafe, soft studio lighting, shallow depth of field, royal cream gold background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "yen-tiec-hoang-gia",
+    "name": "Yến Tiệc Hoàng Gia (4 ly)",
+    "images": {
+      "main": {
+        "webp": "/images/products/yen-tiec-hoang-gia-main.webp",
+        "fallback": "/images/products/yen-tiec-hoang-gia-main.svg",
+        "prompt": "professional food photography of Yến Tiệc Hoàng Gia (4 ly) bubble tea in a clear plastic cup with tùy chọn topping, condensation droplets, soft studio lighting, shallow depth of field, royal golden yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/yen-tiec-hoang-gia-detail.webp",
+        "fallback": "/images/products/yen-tiec-hoang-gia-detail.svg",
+        "prompt": "professional macro food photography of Yến Tiệc Hoàng Gia (4 ly), close-up of tùy chọn topping texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, royal golden yellow background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/yen-tiec-hoang-gia-lifestyle.webp",
+        "fallback": "/images/products/yen-tiec-hoang-gia-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Yến Tiệc Hoàng Gia (4 ly) bubble tea with tùy chọn topping at a welcoming modern cafe, soft studio lighting, shallow depth of field, royal golden yellow background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  },
+  {
+    "slug": "hop-qua-hoang-gia",
+    "name": "Hộp quà Hoàng Gia",
+    "images": {
+      "main": {
+        "webp": "/images/products/hop-qua-hoang-gia-main.webp",
+        "fallback": "/images/products/hop-qua-hoang-gia-main.svg",
+        "prompt": "professional food photography of Hộp quà Hoàng Gia bubble tea in a clear plastic cup with không áp dụng, condensation droplets, soft studio lighting, shallow depth of field, royal burgundy gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "detail": {
+        "webp": "/images/products/hop-qua-hoang-gia-detail.webp",
+        "fallback": "/images/products/hop-qua-hoang-gia-detail.svg",
+        "prompt": "professional macro food photography of Hộp quà Hoàng Gia, close-up of không áp dụng texture and creamy tea layers in a clear cup, condensation droplets, soft studio lighting, shallow depth of field, royal burgundy gold background, 45-degree angle, ultra detailed, 4k"
+      },
+      "lifestyle": {
+        "webp": "/images/products/hop-qua-hoang-gia-lifestyle.webp",
+        "fallback": "/images/products/hop-qua-hoang-gia-lifestyle.svg",
+        "prompt": "professional lifestyle food photography of a hand holding Hộp quà Hoàng Gia bubble tea with không áp dụng at a welcoming modern cafe, soft studio lighting, shallow depth of field, royal burgundy gold background, 45-degree angle, ultra detailed, 4k"
+      }
+    }
+  }
+]

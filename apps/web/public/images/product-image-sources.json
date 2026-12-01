@@ -1,0 +1,1002 @@
+[
+  {
+    "slug": "tra-sua-tran-chau-duong-den",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-tran-chau-duong-den-main.webp",
+        "fallback": "/images/products/tra-sua-tran-chau-duong-den-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-tran-chau-duong-den-detail.webp",
+        "fallback": "/images/products/tra-sua-tran-chau-duong-den-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-tran-chau-duong-den-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-tran-chau-duong-den-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-thai-xanh",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-thai-xanh-main.webp",
+        "fallback": "/images/products/tra-sua-thai-xanh-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-thai-xanh-detail.webp",
+        "fallback": "/images/products/tra-sua-thai-xanh-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-thai-xanh-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-thai-xanh-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-thai-do",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-thai-do-main.webp",
+        "fallback": "/images/products/tra-sua-thai-do-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-thai-do-detail.webp",
+        "fallback": "/images/products/tra-sua-thai-do-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-thai-do-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-thai-do-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "hong-tra-sua",
+    "images": {
+      "main": {
+        "webp": "/images/products/hong-tra-sua-main.webp",
+        "fallback": "/images/products/hong-tra-sua-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/hong-tra-sua-detail.webp",
+        "fallback": "/images/products/hong-tra-sua-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/hong-tra-sua-lifestyle.webp",
+        "fallback": "/images/products/hong-tra-sua-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-oolong",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-oolong-main.webp",
+        "fallback": "/images/products/tra-sua-oolong-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-oolong-detail.webp",
+        "fallback": "/images/products/tra-sua-oolong-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-oolong-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-oolong-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-earl-grey",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-earl-grey-main.webp",
+        "fallback": "/images/products/tra-sua-earl-grey-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-earl-grey-detail.webp",
+        "fallback": "/images/products/tra-sua-earl-grey-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-earl-grey-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-earl-grey-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-khoai-mon",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-khoai-mon-main.webp",
+        "fallback": "/images/products/tra-sua-khoai-mon-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-khoai-mon-detail.webp",
+        "fallback": "/images/products/tra-sua-khoai-mon-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-khoai-mon-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-khoai-mon-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-hokkaido",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-hokkaido-main.webp",
+        "fallback": "/images/products/tra-sua-hokkaido-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-hokkaido-detail.webp",
+        "fallback": "/images/products/tra-sua-hokkaido-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-hokkaido-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-hokkaido-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-matcha",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-matcha-main.webp",
+        "fallback": "/images/products/tra-sua-matcha-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-matcha-detail.webp",
+        "fallback": "/images/products/tra-sua-matcha-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-matcha-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-matcha-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-hojicha",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-hojicha-main.webp",
+        "fallback": "/images/products/tra-sua-hojicha-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-hojicha-detail.webp",
+        "fallback": "/images/products/tra-sua-hojicha-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-hojicha-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-hojicha-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "sua-tuoi-tran-chau-duong-den",
+    "images": {
+      "main": {
+        "webp": "/images/products/sua-tuoi-tran-chau-duong-den-main.webp",
+        "fallback": "/images/products/sua-tuoi-tran-chau-duong-den-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/sua-tuoi-tran-chau-duong-den-detail.webp",
+        "fallback": "/images/products/sua-tuoi-tran-chau-duong-den-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/sua-tuoi-tran-chau-duong-den-lifestyle.webp",
+        "fallback": "/images/products/sua-tuoi-tran-chau-duong-den-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-nuong",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-nuong-main.webp",
+        "fallback": "/images/products/tra-sua-nuong-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-nuong-detail.webp",
+        "fallback": "/images/products/tra-sua-nuong-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-nuong-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-nuong-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-kem-muoi",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-kem-muoi-main.webp",
+        "fallback": "/images/products/tra-sua-kem-muoi-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-kem-muoi-detail.webp",
+        "fallback": "/images/products/tra-sua-kem-muoi-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-kem-muoi-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-kem-muoi-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-pudding-trung",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-pudding-trung-main.webp",
+        "fallback": "/images/products/tra-sua-pudding-trung-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-pudding-trung-detail.webp",
+        "fallback": "/images/products/tra-sua-pudding-trung-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-pudding-trung-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-pudding-trung-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-socola-bi",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-socola-bi-main.webp",
+        "fallback": "/images/products/tra-sua-socola-bi-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-socola-bi-detail.webp",
+        "fallback": "/images/products/tra-sua-socola-bi-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-socola-bi-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-socola-bi-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-bac-ha",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-bac-ha-main.webp",
+        "fallback": "/images/products/tra-sua-bac-ha-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-bac-ha-detail.webp",
+        "fallback": "/images/products/tra-sua-bac-ha-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-bac-ha-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-bac-ha-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-vua-hoang-kim",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-vua-hoang-kim-main.webp",
+        "fallback": "/images/products/tra-sua-vua-hoang-kim-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-vua-hoang-kim-detail.webp",
+        "fallback": "/images/products/tra-sua-vua-hoang-kim-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-vua-hoang-kim-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-vua-hoang-kim-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-ngai-vang",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-ngai-vang-main.webp",
+        "fallback": "/images/products/tra-sua-ngai-vang-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-ngai-vang-detail.webp",
+        "fallback": "/images/products/tra-sua-ngai-vang-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-ngai-vang-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-ngai-vang-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-hoang-gia",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-hoang-gia-main.webp",
+        "fallback": "/images/products/tra-sua-hoang-gia-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-hoang-gia-detail.webp",
+        "fallback": "/images/products/tra-sua-hoang-gia-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-hoang-gia-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-hoang-gia-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-vua-khoai-mon",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-vua-khoai-mon-main.webp",
+        "fallback": "/images/products/tra-sua-vua-khoai-mon-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-vua-khoai-mon-detail.webp",
+        "fallback": "/images/products/tra-sua-vua-khoai-mon-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-vua-khoai-mon-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-vua-khoai-mon-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-dao-cam-sa",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-dao-cam-sa-main.webp",
+        "fallback": "/images/products/tra-dao-cam-sa-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-dao-cam-sa-detail.webp",
+        "fallback": "/images/products/tra-dao-cam-sa-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-dao-cam-sa-lifestyle.webp",
+        "fallback": "/images/products/tra-dao-cam-sa-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-vai",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-vai-main.webp",
+        "fallback": "/images/products/tra-vai-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-vai-detail.webp",
+        "fallback": "/images/products/tra-vai-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-vai-lifestyle.webp",
+        "fallback": "/images/products/tra-vai-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-dau-tam",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-dau-tam-main.webp",
+        "fallback": "/images/products/tra-dau-tam-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-dau-tam-detail.webp",
+        "fallback": "/images/products/tra-dau-tam-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-dau-tam-lifestyle.webp",
+        "fallback": "/images/products/tra-dau-tam-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-xoai",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-xoai-main.webp",
+        "fallback": "/images/products/tra-xoai-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-xoai-detail.webp",
+        "fallback": "/images/products/tra-xoai-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-xoai-lifestyle.webp",
+        "fallback": "/images/products/tra-xoai-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-chanh-day",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-chanh-day-main.webp",
+        "fallback": "/images/products/tra-chanh-day-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-chanh-day-detail.webp",
+        "fallback": "/images/products/tra-chanh-day-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-chanh-day-lifestyle.webp",
+        "fallback": "/images/products/tra-chanh-day-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-oi-hong",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-oi-hong-main.webp",
+        "fallback": "/images/products/tra-oi-hong-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-oi-hong-detail.webp",
+        "fallback": "/images/products/tra-oi-hong-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-oi-hong-lifestyle.webp",
+        "fallback": "/images/products/tra-oi-hong-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-dua-luoi",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-dua-luoi-main.webp",
+        "fallback": "/images/products/tra-dua-luoi-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-dua-luoi-detail.webp",
+        "fallback": "/images/products/tra-dua-luoi-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-dua-luoi-lifestyle.webp",
+        "fallback": "/images/products/tra-dua-luoi-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-nho",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-nho-main.webp",
+        "fallback": "/images/products/tra-nho-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-nho-detail.webp",
+        "fallback": "/images/products/tra-nho-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-nho-lifestyle.webp",
+        "fallback": "/images/products/tra-nho-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-oolong-kem-cheese",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-oolong-kem-cheese-main.webp",
+        "fallback": "/images/products/tra-oolong-kem-cheese-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-oolong-kem-cheese-detail.webp",
+        "fallback": "/images/products/tra-oolong-kem-cheese-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-oolong-kem-cheese-lifestyle.webp",
+        "fallback": "/images/products/tra-oolong-kem-cheese-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "hong-tra-macchiato",
+    "images": {
+      "main": {
+        "webp": "/images/products/hong-tra-macchiato-main.webp",
+        "fallback": "/images/products/hong-tra-macchiato-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/hong-tra-macchiato-detail.webp",
+        "fallback": "/images/products/hong-tra-macchiato-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/hong-tra-macchiato-lifestyle.webp",
+        "fallback": "/images/products/hong-tra-macchiato-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "matcha-kem-cheese",
+    "images": {
+      "main": {
+        "webp": "/images/products/matcha-kem-cheese-main.webp",
+        "fallback": "/images/products/matcha-kem-cheese-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/matcha-kem-cheese-detail.webp",
+        "fallback": "/images/products/matcha-kem-cheese-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/matcha-kem-cheese-lifestyle.webp",
+        "fallback": "/images/products/matcha-kem-cheese-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-dao-macchiato",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-dao-macchiato-main.webp",
+        "fallback": "/images/products/tra-dao-macchiato-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-dao-macchiato-detail.webp",
+        "fallback": "/images/products/tra-dao-macchiato-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-dao-macchiato-lifestyle.webp",
+        "fallback": "/images/products/tra-dao-macchiato-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "tra-sua-oolong-kem-muoi",
+    "images": {
+      "main": {
+        "webp": "/images/products/tra-sua-oolong-kem-muoi-main.webp",
+        "fallback": "/images/products/tra-sua-oolong-kem-muoi-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/tra-sua-oolong-kem-muoi-detail.webp",
+        "fallback": "/images/products/tra-sua-oolong-kem-muoi-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/tra-sua-oolong-kem-muoi-lifestyle.webp",
+        "fallback": "/images/products/tra-sua-oolong-kem-muoi-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "da-xay-matcha",
+    "images": {
+      "main": {
+        "webp": "/images/products/da-xay-matcha-main.webp",
+        "fallback": "/images/products/da-xay-matcha-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/da-xay-matcha-detail.webp",
+        "fallback": "/images/products/da-xay-matcha-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/da-xay-matcha-lifestyle.webp",
+        "fallback": "/images/products/da-xay-matcha-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "da-xay-socola",
+    "images": {
+      "main": {
+        "webp": "/images/products/da-xay-socola-main.webp",
+        "fallback": "/images/products/da-xay-socola-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/da-xay-socola-detail.webp",
+        "fallback": "/images/products/da-xay-socola-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/da-xay-socola-lifestyle.webp",
+        "fallback": "/images/products/da-xay-socola-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "da-xay-khoai-mon",
+    "images": {
+      "main": {
+        "webp": "/images/products/da-xay-khoai-mon-main.webp",
+        "fallback": "/images/products/da-xay-khoai-mon-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/da-xay-khoai-mon-detail.webp",
+        "fallback": "/images/products/da-xay-khoai-mon-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/da-xay-khoai-mon-lifestyle.webp",
+        "fallback": "/images/products/da-xay-khoai-mon-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "smoothie-xoai",
+    "images": {
+      "main": {
+        "webp": "/images/products/smoothie-xoai-main.webp",
+        "fallback": "/images/products/smoothie-xoai-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/smoothie-xoai-detail.webp",
+        "fallback": "/images/products/smoothie-xoai-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/smoothie-xoai-lifestyle.webp",
+        "fallback": "/images/products/smoothie-xoai-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "smoothie-dau",
+    "images": {
+      "main": {
+        "webp": "/images/products/smoothie-dau-main.webp",
+        "fallback": "/images/products/smoothie-dau-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/smoothie-dau-detail.webp",
+        "fallback": "/images/products/smoothie-dau-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/smoothie-dau-lifestyle.webp",
+        "fallback": "/images/products/smoothie-dau-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "smoothie-viet-quat",
+    "images": {
+      "main": {
+        "webp": "/images/products/smoothie-viet-quat-main.webp",
+        "fallback": "/images/products/smoothie-viet-quat-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/smoothie-viet-quat-detail.webp",
+        "fallback": "/images/products/smoothie-viet-quat-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/smoothie-viet-quat-lifestyle.webp",
+        "fallback": "/images/products/smoothie-viet-quat-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "ca-phe-sua",
+    "images": {
+      "main": {
+        "webp": "/images/products/ca-phe-sua-main.webp",
+        "fallback": "/images/products/ca-phe-sua-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/ca-phe-sua-detail.webp",
+        "fallback": "/images/products/ca-phe-sua-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/ca-phe-sua-lifestyle.webp",
+        "fallback": "/images/products/ca-phe-sua-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "bac-xiu",
+    "images": {
+      "main": {
+        "webp": "/images/products/bac-xiu-main.webp",
+        "fallback": "/images/products/bac-xiu-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/bac-xiu-detail.webp",
+        "fallback": "/images/products/bac-xiu-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/bac-xiu-lifestyle.webp",
+        "fallback": "/images/products/bac-xiu-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "ca-phe-muoi",
+    "images": {
+      "main": {
+        "webp": "/images/products/ca-phe-muoi-main.webp",
+        "fallback": "/images/products/ca-phe-muoi-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/ca-phe-muoi-detail.webp",
+        "fallback": "/images/products/ca-phe-muoi-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/ca-phe-muoi-lifestyle.webp",
+        "fallback": "/images/products/ca-phe-muoi-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "ca-phe-dua",
+    "images": {
+      "main": {
+        "webp": "/images/products/ca-phe-dua-main.webp",
+        "fallback": "/images/products/ca-phe-dua-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/ca-phe-dua-detail.webp",
+        "fallback": "/images/products/ca-phe-dua-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/ca-phe-dua-lifestyle.webp",
+        "fallback": "/images/products/ca-phe-dua-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "cold-brew-cam",
+    "images": {
+      "main": {
+        "webp": "/images/products/cold-brew-cam-main.webp",
+        "fallback": "/images/products/cold-brew-cam-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/cold-brew-cam-detail.webp",
+        "fallback": "/images/products/cold-brew-cam-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/cold-brew-cam-lifestyle.webp",
+        "fallback": "/images/products/cold-brew-cam-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "yogurt-dau",
+    "images": {
+      "main": {
+        "webp": "/images/products/yogurt-dau-main.webp",
+        "fallback": "/images/products/yogurt-dau-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/yogurt-dau-detail.webp",
+        "fallback": "/images/products/yogurt-dau-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/yogurt-dau-lifestyle.webp",
+        "fallback": "/images/products/yogurt-dau-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "yogurt-xoai",
+    "images": {
+      "main": {
+        "webp": "/images/products/yogurt-xoai-main.webp",
+        "fallback": "/images/products/yogurt-xoai-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/yogurt-xoai-detail.webp",
+        "fallback": "/images/products/yogurt-xoai-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/yogurt-xoai-lifestyle.webp",
+        "fallback": "/images/products/yogurt-xoai-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "sua-chua-viet-quat",
+    "images": {
+      "main": {
+        "webp": "/images/products/sua-chua-viet-quat-main.webp",
+        "fallback": "/images/products/sua-chua-viet-quat-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/sua-chua-viet-quat-detail.webp",
+        "fallback": "/images/products/sua-chua-viet-quat-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/sua-chua-viet-quat-lifestyle.webp",
+        "fallback": "/images/products/sua-chua-viet-quat-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "combo-2-ly",
+    "images": {
+      "main": {
+        "webp": "/images/products/combo-2-ly-main.webp",
+        "fallback": "/images/products/combo-2-ly-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/combo-2-ly-detail.webp",
+        "fallback": "/images/products/combo-2-ly-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/combo-2-ly-lifestyle.webp",
+        "fallback": "/images/products/combo-2-ly-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "yen-tiec-hoang-gia",
+    "images": {
+      "main": {
+        "webp": "/images/products/yen-tiec-hoang-gia-main.webp",
+        "fallback": "/images/products/yen-tiec-hoang-gia-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/yen-tiec-hoang-gia-detail.webp",
+        "fallback": "/images/products/yen-tiec-hoang-gia-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/yen-tiec-hoang-gia-lifestyle.webp",
+        "fallback": "/images/products/yen-tiec-hoang-gia-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  },
+  {
+    "slug": "hop-qua-hoang-gia",
+    "images": {
+      "main": {
+        "webp": "/images/products/hop-qua-hoang-gia-main.webp",
+        "fallback": "/images/products/hop-qua-hoang-gia-main.svg",
+        "preferred": "fallback"
+      },
+      "detail": {
+        "webp": "/images/products/hop-qua-hoang-gia-detail.webp",
+        "fallback": "/images/products/hop-qua-hoang-gia-detail.svg",
+        "preferred": "fallback"
+      },
+      "lifestyle": {
+        "webp": "/images/products/hop-qua-hoang-gia-lifestyle.webp",
+        "fallback": "/images/products/hop-qua-hoang-gia-lifestyle.svg",
+        "preferred": "fallback"
+      }
+    }
+  }
+]
